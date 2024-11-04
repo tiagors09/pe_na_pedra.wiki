@@ -1,2 +1,17 @@
-# Diagrama de caso de uso do sistema
-![Diagrama de caso de uso do sistema](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/pe-na-pedra-usecase/pe-na-pedra.png)
+# Diagramas de Caso de Uso do Sistema
+
+![Diagrama de caso de uso 1](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/pe_na_pedra_usecase_1.png)
+
+![Diagrama de caso de uso 2](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/pe_na_pedra_usecase_2.png)
+
+![Diagrama de caso de uso 3](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/pe_na_pedra_usecase_3.png)
+
+![Diagrama de caso de uso 4](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/pe_na_pedra_usecase_4.png)
+
+![Diagrama de caso de uso 5](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/pe_na_pedra_usecase_5.png)
+
+![Diagrama de caso de uso 6](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/pe_na_pedra_usecase_6.png)
+
+![Diagrama de caso de uso 7](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/pe_na_pedra_usecase_7.png)
+
+![Diagrama de caso de uso 8](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/pe_na_pedra_usecase_8.png)
