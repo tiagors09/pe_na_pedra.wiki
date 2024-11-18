@@ -21,3 +21,9 @@
 ![Diagrama de classe 1](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/pe_na_pedra_class_diagram_1.png)
 
 ![Diagrama de classe 2](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/pe_na_pedra_class_diagram_2.png)
+
+![Diagrama de classe 3](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/pe_na_pedra_class_diagram_3.png)
+
+![Diagrama de classe 4](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/pe_na_pedra_class_diagram_4.png)
+
+![Diagrama de classe 5](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/pe_na_pedra_class_diagram_5.png)
