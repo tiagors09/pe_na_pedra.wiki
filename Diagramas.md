@@ -15,3 +15,9 @@
 ![Diagrama de caso de uso 7](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/pe_na_pedra_usecase_7.png)
 
 ![Diagrama de caso de uso 8](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/pe_na_pedra_usecase_8.png)
+
+# Diagramas de Classe do Sistema
+
+![Diagrama de classe 1](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/pe_na_pedra_class_diagram_1.png)
+
+![Diagrama de classe 2](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/pe_na_pedra_class_diagram_2.png)
