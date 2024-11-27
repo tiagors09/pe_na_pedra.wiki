@@ -39,3 +39,5 @@
 ![Diagrama de classe 9](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/class_diagrams/pe_na_pedra_class_diagram_9.png)
 
 ## Diagrama de sequência
+
+![Diagrama de sequência 1](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/sequence_diagrams/pe_na_pedra_class_diagram_1.png)
