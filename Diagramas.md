@@ -40,7 +40,7 @@ Esses modelos possuem dois métodos, o `toJson`, que converte o objeto para um `
 
 `TrailModel` é o modelo da trilha, cada trilha possui um `id`, `name`, `difficulty`, `location` e uma lista de coordenadas que define a rota (`route`). `CoordinatesList` é um tipo definido criado, é uma lista de modelos de coordenadas, `List<CoordinatesModel>`.
 
-`MonthlyTrailModel` é o modelo do calendário mensal de trilhas, ele possui uma lista de trilhas do tipo definido criado `TrailList`, tendo `toJson` e o construtor `fromJson`.
+`MonthlyEventModel` é o modelo do calendário mensal de eventos, ele possui uma lista de eventos do tipo definido criado `EventslList`, tendo `toJson` e o construtor `fromJson`.
 
 `EventModel` é o modelo de um evento, o evento caracterizado por um conjunto de no máximo trinta trilheiros, dada por `HikersList`, um tipo definido criado, que é um `List<Hiker>`, uma trilha, um ponto de encontro, um horário de encontro e uma data para o evento.
 
