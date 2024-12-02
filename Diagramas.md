@@ -1,10 +1,18 @@
 # Diagramas
 
+Bem-vindo a página de diagramas! Aqui você irá encontrar os diagramas relacionados aos casos de uso, diagramas de classe e diagramas de sequência.
+
 ## Diagramas de Caso de Uso do Sistema
+
+A seguir serão mostradas os casos de uso do sistema, cada conjunto de caso de uso será feito uma explicação logo abaixo.
 
 ![Diagrama de caso de uso 1](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/usecases_diagrams/pe_na_pedra_usecase_1.png)
 
+Um trilheiro é uma pessoa que realiza trilha. O administrador é um papel que um trilheiro exerce, ele coordena o grupo Pé na Pedra. Para um trilheiro ser administador, é necessário que outro administrador eleve seus privilégios.
+
 ![Diagrama de caso de uso 2](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/usecases_diagrams/pe_na_pedra_usecase_2.png)
+
+O administrador é capaz de criar uma trilha. A trilha é feita mapeando a rota, muito semelhante ao aplicativo Strava. Também é informado dados da trilha como, nome, dificuldade, rota, etc. O administrador é capaz de banir membros que desrespeite as regras do grupo Pé na Pedra.
 
 ![Diagrama de caso de uso 3](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/usecases_diagrams/pe_na_pedra_usecase_3.png)
 
@@ -20,9 +28,17 @@
 
 ## Diagramas de Classe do Sistema
 
+A seguir serão mostradas os diagramas de classe do sistema.
+
 ![Diagrama de classe 1](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/class_diagrams/pe_na_pedra_class_diagram_1.png)
 
+`HikerModel` se refere a classe do trilheiro. `CoordinatesModel` se refere a classe de coordenadas, onde guardará dados como latitude, logitude e endereço. Elas usam um tipo definido criado, o `JsonMap`, que é um `Map<String, dynamic>`, um `hashmap` com chaves do tipo `String` e chaves do tipo `dynamic`.
+
+Esses modelos possuem dois métodos, o `toJson`, que converte o objeto para um `json`, e o `fromJson`, onde recebe uma resposta do tipo `JsonMap` atribuindo cada chave do `hashmap` a um atributo de um novo objeto criado do modelo e retornando o mesmo.
+
 ![Diagrama de classe 2](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/class_diagrams/pe_na_pedra_class_diagram_2.png)
+
+`TrailModel` é o modelo da trilha, cada trilha possui um `id`, `name`, `difficulty`, `location` e uma lista de coordenadas que define a rota (`route`). `CoordinatesList` é um tipo definido criado, é uma lista de modelos de coordenadas, `List<CoordinatesModel>`.
 
 ![Diagrama de classe 3](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/class_diagrams/pe_na_pedra_class_diagram_3.png)
 
