@@ -34,11 +34,15 @@ A seguir serão mostradas os diagramas de classe do sistema.
 
 `HikerModel` se refere a classe do trilheiro. `CoordinatesModel` se refere a classe de coordenadas, onde guardará dados como latitude, logitude e endereço. Elas usam um tipo definido criado, o `JsonMap`, que é um `Map<String, dynamic>`, um `hashmap` com chaves do tipo `String` e chaves do tipo `dynamic`.
 
-Esses modelos possuem dois métodos, o `toJson`, que converte o objeto para um `json`, e o `fromJson`, onde recebe uma resposta do tipo `JsonMap` atribuindo cada chave do `hashmap` a um atributo de um novo objeto criado do modelo e retornando o mesmo.
+Esses modelos possuem dois métodos, o `toJson`, que converte o objeto para um `json`, e o `fromJson`, onde recebe uma resposta do tipo `JsonMap` atribuindo cada chave do `hashmap` a um atributo de um novo objeto criado do modelo e retornando o mesmo. `fromJson` em todo modelo é um construtor nomeado, uma técnica do dart, capaz de criar vários construtores diferentes.
 
 ![Diagrama de classe 2](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/class_diagrams/pe_na_pedra_class_diagram_2.png)
 
 `TrailModel` é o modelo da trilha, cada trilha possui um `id`, `name`, `difficulty`, `location` e uma lista de coordenadas que define a rota (`route`). `CoordinatesList` é um tipo definido criado, é uma lista de modelos de coordenadas, `List<CoordinatesModel>`.
+
+`MonthlyTrailModel` é o modelo do calendário mensal de trilhas, ele possui uma lista de trilhas do tipo definido criado `TrailList`, tendo `toJson` e o construtor `fromJson`.
+
+`EventModel` é o modelo de um evento, o evento caracterizado por um conjunto de no máximo trinta trilheiros, dada por `HikersList`, um tipo definido criado, que é um `List<Hiker>`, uma trilha, um ponto de encontro, um horário de encontro e uma data para o evento.
 
 ![Diagrama de classe 3](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/class_diagrams/pe_na_pedra_class_diagram_3.png)
 
