@@ -46,9 +46,19 @@ Esses modelos possuem dois métodos, o `toJson`, que converte o objeto para um `
 
 ![Diagrama de classe 3](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/class_diagrams/pe_na_pedra_class_diagram_3.png)
 
+`MonthlyEventController` é o controlador responsável por adicionar e remover eventos de um mês especifico.
+
+`EventController` é o responsável por gerenciar a classe de modelo, podendo adicionar trilheiros, respeitando o limite superior, remover trilheiro, mudar ponto de encontro, horário de encontro e data da trilha.
+
 ![Diagrama de classe 4](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/class_diagrams/pe_na_pedra_class_diagram_4.png)
 
+`AuthFormController`, `TrailFormController`, `HikerEditFormController` são _mixins_ responsáveis por conterem os métodos de validação e salvamento dos dados do formulário. Eles utilizam do `JsonMap` para definir o tipo do `formData, um `HashMap` onde as chaves são do tipo `String` e os valores são dinâmicos(`dynamic`). O `formData` guarda os valores dos campos para uma validação posteriori.
+
 ![Diagrama de classe 5](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/class_diagrams/pe_na_pedra_class_diagram_5.png)
+
+`AuthOrHomeView` é um _widget_ responsável por decidir se será feito o _sing up_(`SignUpView`) ou _sign in_(`SignInView`), caso não esteja autenticado no sistema, ou mostrar a tela de _home_ caso esteja autenticado no sistema.
+
+`SignInView` e `SignUpView` utilizam o `AuthFormController` para controlar a autenticação do usuário.
 
 ![Diagrama de classe 6](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/class_diagrams/pe_na_pedra_class_diagram_6.png)
 
