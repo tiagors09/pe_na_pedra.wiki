@@ -73,3 +73,7 @@ Esses modelos possuem dois métodos, o `toJson`, que converte o objeto para um `
 ![Diagrama de sequência 1](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/sequence_diagrams/pe_na_pedra_sequence_diagram_1.png)
 
 ![Diagrama de sequência 2](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/sequence_diagrams/pe_na_pedra_sequence_diagram_2.png)
+
+![Diagrama de sequência 3](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/sequence_diagrams/pe_na_pedra_sequence_diagram_3.png)
+
+![Diagrama de sequência 4](https://github.com/tiagors09/pe_na_pedra/blob/main/docs/diagrams/out/sequence_diagrams/pe_na_pedra_sequence_diagram_4.png)
